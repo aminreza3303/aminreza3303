@@ -1,6 +1,33 @@
 # Hi, I’m Aminreza.
 
-I build tools for people who have to decide what to buy, what fits, and what to do when the data is incomplete.
+I build learning algorithms from scratch in Python. These two experiments let you change an input and trace the result in your browser.
+
+<table>
+<tr>
+<td width="57%"><a href="https://aminreza3303.github.io/graph-by-hand/"><img src="graph.png" alt="Two fixed labels spread through a network of fourteen nodes" width="440"></a></td>
+<td align="center"><a href="https://aminreza3303.github.io/grad-by-hand/"><img src="xor.png" alt="XOR classifier separating opposite corners after 75 updates" width="258"></a></td>
+</tr>
+<tr>
+<td valign="top">
+
+**[Graph by Hand](https://github.com/aminreza3303/graph-by-hand)**
+
+How far can a label travel? Set H to −1 and watch label propagation flip the prediction at G, two edges away.
+
+[Experiment with the graph](https://aminreza3303.github.io/graph-by-hand/)
+
+</td>
+<td valign="top">
+
+**[Grad by Hand](https://github.com/aminreza3303/grad-by-hand)**
+
+I wrote a small autodiff engine to train a network on XOR. Replay 200 updates, then try changing one weight.
+
+[Change a weight](https://aminreza3303.github.io/grad-by-hand/)
+
+</td>
+</tr>
+</table>
 
 ### Why did a locker bank with 14 empty doors reject a parcel?
 
