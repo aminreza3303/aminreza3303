@@ -37,6 +37,12 @@ All four large doors were taken. I built **Parcel Replay** to see which deliveri
 
 [Replay that delivery](https://aminreza3303.github.io/parcel-replay/?parcel=P-201) · [Read the model and run the tests](https://github.com/aminreza3303/parcel-replay#the-decision)
 
+### Which agent skills can move between tools?
+
+[Skill Lens](https://github.com/aminreza3303/skill-lens) compares 1,000 public skills across Claude Code, Codex and Antigravity. I traced setup signals to their source lines so a team can check dependencies before installing a skill.
+
+[Filter by product stage](https://aminreza3303.github.io/skill-lens/) · [See a false positive](https://github.com/aminreza3303/skill-lens#what-changes-when-you-switch-hosts)
+
 ### Other decisions I’ve worked on
 
 | Question | Tool |
